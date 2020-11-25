@@ -8,8 +8,8 @@ Here gRPC is using JSON encoding, we can use protobuf as well.
 
 ## Envoy command:    
 
-_envoy --config-path <PATH to envoy file>/envoy-config.yaml_
+_envoy --config-path envoy-config.yaml_
 
 Debug Mode:
 
-_envoy --config-path <PATH to envoy file>/envoy-config.yaml -l debug_
+_envoy --config-path envoy-config.yaml -l debug_
